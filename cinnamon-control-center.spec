@@ -12,7 +12,7 @@
 Summary: Utilities to configure the Cinnamon desktop
 Name:    cinnamon-control-center
 Version: 6.8.1
-Release: 1
+Release: 2
 # The following files contain code from
 # ISC for panels/network/rfkill.h
 # And MIT for wacom/calibrator/calibrator.c
@@ -22,7 +22,7 @@ Release: 1
 # wacom/calibrator/main.c
 Group:  Graphical desktop/Cinnamon
 License: GPLv2+ and LGPLv2+ and MIT and ISC
-URL:     https://cinnamon.linuxmint.com
+URL:     https://github.com/linuxmint/cinnamon-control-center
 Source0: https://github.com/linuxmint/cinnamon-control-center/archive/%{version}/%{name}-%{version}.tar.gz
 
 Requires: %{libname} = %{version}-%{release}
